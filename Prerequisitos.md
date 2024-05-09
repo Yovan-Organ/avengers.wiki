@@ -1,0 +1,5 @@
+## Sistema operativo
+### Windows 
+
+### ios
+
